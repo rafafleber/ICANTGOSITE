@@ -1,0 +1,40 @@
+ICANT — GITHUB + VERCEL SEM VARIÁVEIS
+VERSÃO 3.0.0
+
+ESTA VERSÃO NÃO USA:
+- Firebase
+- banco de dados externo
+- Vercel Blob
+- API própria
+- servidor Node persistente
+- Environment Variables da Vercel
+- senha ou token dentro do código
+
+COMO PUBLICAR
+1. Apague os arquivos antigos do repositório rafaleber/icantstr.
+2. Envie TODO o conteúdo desta pasta para a raiz do repositório.
+3. Aguarde a Vercel fazer o deploy automático.
+4. Abra a loja: https://icantstr.vercel.app/
+5. Abra o painel privado: https://icantstr.vercel.app/adm/
+6. No painel, cole um token fine-grained da conta GitHub rafaleber.
+
+O TOKEN PRECISA TER
+- Repository access: Only select repositories
+- Repositório: icantstr
+- Contents: Read and write
+- Metadata: Read-only
+
+O painel verifica que o token pertence à conta rafaleber. Ele fica somente no navegador e nunca é salvo no repositório. Você pode guardar o token neste computador usando um PIN criptografado.
+
+FLUXO NORMAL
+- Edite no painel.
+- Clique em SALVAR para mandar o rascunho ao GitHub.
+- Confira a prévia.
+- Clique em PUBLICAR LOJA.
+- A Vercel detecta o commit e atualiza o site automaticamente.
+
+IMPORTANTE
+- O repositório deve continuar conectado à Vercel.
+- Não publique seu token em arquivos, prints ou mensagens.
+- O painel não aparece no menu da loja e está bloqueado para mecanismos de busca.
+- A rota /adm pode ser conhecida, mas ninguém consegue editar sem um token válido da conta rafaleber com escrita no repositório.

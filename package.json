@@ -1,0 +1,9 @@
+{
+  "name": "icant-github-vercel-sem-env",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --check assets/js/github-browser.js && node --check assets/js/site.js && node --check assets/js/admin.js"
+  }
+}

@@ -1,0 +1,543 @@
+{
+  "published": {
+    "schemaVersion": 2,
+    "updatedAt": "2026-07-27T17:50:33.139435Z",
+    "settings": {
+      "brand": {
+        "name": "ICANT",
+        "slogan": "CANT? MAKE IT CAN.",
+        "logo": "/assets/img/icant-logo.png",
+        "logoAlt": "ICANT",
+        "logoAnimation": true,
+        "logoSpeed": 2.1,
+        "logoWidthDesktop": 205,
+        "logoWidthMobile": 145
+      },
+      "theme": {
+        "background": "#000000",
+        "surface": "#ffffff",
+        "text": "#111111",
+        "inverse": "#ffffff",
+        "muted": "#747474",
+        "accent": "#000000",
+        "card": "#f2f2f2",
+        "radius": 0,
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "baseSize": 15,
+        "container": 1460,
+        "headerBackground": "#000000",
+        "headerText": "#ffffff",
+        "announcementBackground": "#ffffff",
+        "announcementText": "#000000",
+        "benefitsBackground": "#0c0c0c",
+        "benefitsText": "#ffffff",
+        "footerBackground": "#080808",
+        "footerText": "#ffffff"
+      },
+      "announcement": {
+        "enabled": true,
+        "text": "CANT? MAKE IT CAN. — NOVA EXPERIÊNCIA ICANT"
+      },
+      "benefits": [
+        {
+          "id": "benefit_shipping",
+          "icon": "◇",
+          "text": "ENVIO PARA TODO O BRASIL"
+        },
+        {
+          "id": "benefit_exchange",
+          "icon": "↻",
+          "text": "TROCAS DISPONÍVEIS"
+        },
+        {
+          "id": "benefit_drops",
+          "icon": "◆",
+          "text": "DROPS E PEÇAS SELECIONADAS"
+        }
+      ],
+      "navigation": [
+        {
+          "id": "nav_home",
+          "label": "INÍCIO",
+          "url": "/"
+        },
+        {
+          "id": "nav_shop",
+          "label": "SHOP",
+          "url": "#shop"
+        },
+        {
+          "id": "nav_drops",
+          "label": "DROPS",
+          "url": "#drops"
+        },
+        {
+          "id": "nav_outfits",
+          "label": "OUTFITS",
+          "url": "#outfits"
+        },
+        {
+          "id": "nav_about",
+          "label": "SOBRE",
+          "url": "#sobre"
+        }
+      ],
+      "contact": {
+        "whatsapp": "",
+        "email": "",
+        "instagram": "",
+        "tiktok": "",
+        "address": "Belo Horizonte — MG",
+        "supportText": "Fale com a ICANT"
+      },
+      "commerce": {
+        "currency": "BRL",
+        "locale": "pt-BR",
+        "freeShippingAt": 299.99,
+        "defaultShipping": 29.9,
+        "checkoutMode": "whatsapp",
+        "pixKey": "",
+        "lowStockThreshold": 3
+      },
+      "seo": {
+        "title": "ICANT — Official Store",
+        "description": "Streetwear, drops e outfits ICANT.",
+        "keywords": "ICANT, streetwear, roupas, drops, outfits"
+      },
+      "footer": {
+        "text": "ICANT — CANT? MAKE IT CAN.",
+        "copyright": "© 2026 ICANT. Todos os direitos reservados."
+      },
+      "maintenance": {
+        "enabled": false,
+        "title": "ICANT",
+        "message": "Loja em manutenção. Voltamos em breve."
+      },
+      "advanced": {
+        "animationsEnabled": true,
+        "customCSS": "",
+        "customFooterHTML": ""
+      }
+    },
+    "sections": [
+      {
+        "id": "section_hero",
+        "type": "hero",
+        "enabled": true,
+        "order": 1,
+        "data": {
+          "eyebrow": "ICANT STREETWEAR",
+          "title": "CANT?\nMAKE IT CAN.",
+          "text": "Vista a atitude. Construa seu próprio movimento.",
+          "buttonText": "VER SHOP",
+          "buttonLink": "#shop",
+          "image": "/assets/img/icant-banner-right-hd.png",
+          "heightDesktop": 610,
+          "heightMobile": 520,
+          "align": "left",
+          "overlay": 0,
+          "textColor": "#000000",
+          "backgroundColor": "#f7f7f7"
+        }
+      },
+      {
+        "id": "section_launches",
+        "type": "productGrid",
+        "enabled": true,
+        "order": 2,
+        "data": {
+          "anchor": "shop",
+          "title": "LANÇAMENTOS",
+          "subtitle": "AS PEÇAS MAIS NOVAS DA ICANT",
+          "source": "new",
+          "limit": 8,
+          "columns": 4,
+          "showViewAll": true
+        }
+      },
+      {
+        "id": "section_about",
+        "type": "mediaSplit",
+        "enabled": true,
+        "order": 3,
+        "data": {
+          "anchor": "sobre",
+          "eyebrow": "ICANT",
+          "title": "NÃO É SÓ ROUPA.",
+          "text": "É atitude, movimento e construção. A loja nasce para quem transforma limite em ação.",
+          "buttonText": "CONHECER A ICANT",
+          "buttonLink": "#shop",
+          "image": "/assets/img/icant-logo.png",
+          "mediaType": "image",
+          "autoplay": false,
+          "imageSide": "right",
+          "backgroundColor": "#090909",
+          "textColor": "#ffffff"
+        }
+      },
+      {
+        "id": "section_bestsellers",
+        "type": "productGrid",
+        "enabled": true,
+        "order": 4,
+        "data": {
+          "anchor": "drops",
+          "title": "MAIS VENDIDOS",
+          "subtitle": "ESCOLHAS DA COMUNIDADE",
+          "source": "bestseller",
+          "limit": 8,
+          "columns": 4,
+          "showViewAll": false
+        }
+      },
+      {
+        "id": "section_newsletter",
+        "type": "newsletter",
+        "enabled": true,
+        "order": 5,
+        "data": {
+          "title": "ENTRE NO MOVIMENTO",
+          "text": "Receba avisos de drops, reposições e lançamentos.",
+          "placeholder": "SEU MELHOR E-MAIL",
+          "buttonText": "ENTRAR",
+          "backgroundColor": "#eeeeee",
+          "textColor": "#111111"
+        }
+      }
+    ],
+    "products": [],
+    "categories": [
+      {
+        "id": "cat_tshirts",
+        "name": "Camisetas",
+        "slug": "camisetas",
+        "enabled": true
+      },
+      {
+        "id": "cat_pants",
+        "name": "Calças",
+        "slug": "calcas",
+        "enabled": true
+      },
+      {
+        "id": "cat_shoes",
+        "name": "Calçados",
+        "slug": "calcados",
+        "enabled": true
+      },
+      {
+        "id": "cat_accessories",
+        "name": "Acessórios",
+        "slug": "acessorios",
+        "enabled": true
+      }
+    ],
+    "testimonials": [],
+    "media": [],
+    "drops": [],
+    "coupons": [],
+    "outfits": [],
+    "pages": [
+      {
+        "id": "page_about",
+        "title": "Sobre a ICANT",
+        "slug": "sobre-a-icant",
+        "content": "A ICANT representa atitude, movimento e construção. Edite esta página no painel administrativo.",
+        "enabled": true
+      },
+      {
+        "id": "page_shipping",
+        "title": "Entregas e pagamentos",
+        "slug": "entregas-e-pagamentos",
+        "content": "Informe aqui os prazos de envio, formas de pagamento e regras de frete.",
+        "enabled": true
+      },
+      {
+        "id": "page_exchanges",
+        "title": "Trocas e devoluções",
+        "slug": "trocas-e-devolucoes",
+        "content": "Informe aqui sua política de trocas e devoluções.",
+        "enabled": true
+      },
+      {
+        "id": "page_privacy",
+        "title": "Privacidade e cookies",
+        "slug": "privacidade-e-cookies",
+        "content": "Informe aqui como a ICANT trata dados pessoais e cookies.",
+        "enabled": true
+      }
+    ]
+  },
+  "draft": {
+    "schemaVersion": 2,
+    "updatedAt": "2026-07-27T17:50:33.139435Z",
+    "settings": {
+      "brand": {
+        "name": "ICANT",
+        "slogan": "CANT? MAKE IT CAN.",
+        "logo": "/assets/img/icant-logo.png",
+        "logoAlt": "ICANT",
+        "logoAnimation": true,
+        "logoSpeed": 2.1,
+        "logoWidthDesktop": 205,
+        "logoWidthMobile": 145
+      },
+      "theme": {
+        "background": "#000000",
+        "surface": "#ffffff",
+        "text": "#111111",
+        "inverse": "#ffffff",
+        "muted": "#747474",
+        "accent": "#000000",
+        "card": "#f2f2f2",
+        "radius": 0,
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "baseSize": 15,
+        "container": 1460,
+        "headerBackground": "#000000",
+        "headerText": "#ffffff",
+        "announcementBackground": "#ffffff",
+        "announcementText": "#000000",
+        "benefitsBackground": "#0c0c0c",
+        "benefitsText": "#ffffff",
+        "footerBackground": "#080808",
+        "footerText": "#ffffff"
+      },
+      "announcement": {
+        "enabled": true,
+        "text": "CANT? MAKE IT CAN. — NOVA EXPERIÊNCIA ICANT"
+      },
+      "benefits": [
+        {
+          "id": "benefit_shipping",
+          "icon": "◇",
+          "text": "ENVIO PARA TODO O BRASIL"
+        },
+        {
+          "id": "benefit_exchange",
+          "icon": "↻",
+          "text": "TROCAS DISPONÍVEIS"
+        },
+        {
+          "id": "benefit_drops",
+          "icon": "◆",
+          "text": "DROPS E PEÇAS SELECIONADAS"
+        }
+      ],
+      "navigation": [
+        {
+          "id": "nav_home",
+          "label": "INÍCIO",
+          "url": "/"
+        },
+        {
+          "id": "nav_shop",
+          "label": "SHOP",
+          "url": "#shop"
+        },
+        {
+          "id": "nav_drops",
+          "label": "DROPS",
+          "url": "#drops"
+        },
+        {
+          "id": "nav_outfits",
+          "label": "OUTFITS",
+          "url": "#outfits"
+        },
+        {
+          "id": "nav_about",
+          "label": "SOBRE",
+          "url": "#sobre"
+        }
+      ],
+      "contact": {
+        "whatsapp": "",
+        "email": "",
+        "instagram": "",
+        "tiktok": "",
+        "address": "Belo Horizonte — MG",
+        "supportText": "Fale com a ICANT"
+      },
+      "commerce": {
+        "currency": "BRL",
+        "locale": "pt-BR",
+        "freeShippingAt": 299.99,
+        "defaultShipping": 29.9,
+        "checkoutMode": "whatsapp",
+        "pixKey": "",
+        "lowStockThreshold": 3
+      },
+      "seo": {
+        "title": "ICANT — Official Store",
+        "description": "Streetwear, drops e outfits ICANT.",
+        "keywords": "ICANT, streetwear, roupas, drops, outfits"
+      },
+      "footer": {
+        "text": "ICANT — CANT? MAKE IT CAN.",
+        "copyright": "© 2026 ICANT. Todos os direitos reservados."
+      },
+      "maintenance": {
+        "enabled": false,
+        "title": "ICANT",
+        "message": "Loja em manutenção. Voltamos em breve."
+      },
+      "advanced": {
+        "animationsEnabled": true,
+        "customCSS": "",
+        "customFooterHTML": ""
+      }
+    },
+    "sections": [
+      {
+        "id": "section_hero",
+        "type": "hero",
+        "enabled": true,
+        "order": 1,
+        "data": {
+          "eyebrow": "ICANT STREETWEAR",
+          "title": "CANT?\nMAKE IT CAN.",
+          "text": "Vista a atitude. Construa seu próprio movimento.",
+          "buttonText": "VER SHOP",
+          "buttonLink": "#shop",
+          "image": "/assets/img/icant-banner-right-hd.png",
+          "heightDesktop": 610,
+          "heightMobile": 520,
+          "align": "left",
+          "overlay": 0,
+          "textColor": "#000000",
+          "backgroundColor": "#f7f7f7"
+        }
+      },
+      {
+        "id": "section_launches",
+        "type": "productGrid",
+        "enabled": true,
+        "order": 2,
+        "data": {
+          "anchor": "shop",
+          "title": "LANÇAMENTOS",
+          "subtitle": "AS PEÇAS MAIS NOVAS DA ICANT",
+          "source": "new",
+          "limit": 8,
+          "columns": 4,
+          "showViewAll": true
+        }
+      },
+      {
+        "id": "section_about",
+        "type": "mediaSplit",
+        "enabled": true,
+        "order": 3,
+        "data": {
+          "anchor": "sobre",
+          "eyebrow": "ICANT",
+          "title": "NÃO É SÓ ROUPA.",
+          "text": "É atitude, movimento e construção. A loja nasce para quem transforma limite em ação.",
+          "buttonText": "CONHECER A ICANT",
+          "buttonLink": "#shop",
+          "image": "/assets/img/icant-logo.png",
+          "mediaType": "image",
+          "autoplay": false,
+          "imageSide": "right",
+          "backgroundColor": "#090909",
+          "textColor": "#ffffff"
+        }
+      },
+      {
+        "id": "section_bestsellers",
+        "type": "productGrid",
+        "enabled": true,
+        "order": 4,
+        "data": {
+          "anchor": "drops",
+          "title": "MAIS VENDIDOS",
+          "subtitle": "ESCOLHAS DA COMUNIDADE",
+          "source": "bestseller",
+          "limit": 8,
+          "columns": 4,
+          "showViewAll": false
+        }
+      },
+      {
+        "id": "section_newsletter",
+        "type": "newsletter",
+        "enabled": true,
+        "order": 5,
+        "data": {
+          "title": "ENTRE NO MOVIMENTO",
+          "text": "Receba avisos de drops, reposições e lançamentos.",
+          "placeholder": "SEU MELHOR E-MAIL",
+          "buttonText": "ENTRAR",
+          "backgroundColor": "#eeeeee",
+          "textColor": "#111111"
+        }
+      }
+    ],
+    "products": [],
+    "categories": [
+      {
+        "id": "cat_tshirts",
+        "name": "Camisetas",
+        "slug": "camisetas",
+        "enabled": true
+      },
+      {
+        "id": "cat_pants",
+        "name": "Calças",
+        "slug": "calcas",
+        "enabled": true
+      },
+      {
+        "id": "cat_shoes",
+        "name": "Calçados",
+        "slug": "calcados",
+        "enabled": true
+      },
+      {
+        "id": "cat_accessories",
+        "name": "Acessórios",
+        "slug": "acessorios",
+        "enabled": true
+      }
+    ],
+    "testimonials": [],
+    "media": [],
+    "drops": [],
+    "coupons": [],
+    "outfits": [],
+    "pages": [
+      {
+        "id": "page_about",
+        "title": "Sobre a ICANT",
+        "slug": "sobre-a-icant",
+        "content": "A ICANT representa atitude, movimento e construção. Edite esta página no painel administrativo.",
+        "enabled": true
+      },
+      {
+        "id": "page_shipping",
+        "title": "Entregas e pagamentos",
+        "slug": "entregas-e-pagamentos",
+        "content": "Informe aqui os prazos de envio, formas de pagamento e regras de frete.",
+        "enabled": true
+      },
+      {
+        "id": "page_exchanges",
+        "title": "Trocas e devoluções",
+        "slug": "trocas-e-devolucoes",
+        "content": "Informe aqui sua política de trocas e devoluções.",
+        "enabled": true
+      },
+      {
+        "id": "page_privacy",
+        "title": "Privacidade e cookies",
+        "slug": "privacidade-e-cookies",
+        "content": "Informe aqui como a ICANT trata dados pessoais e cookies.",
+        "enabled": true
+      }
+    ]
+  },
+  "publishedAt": null,
+  "draftUpdatedAt": "2026-07-27T17:50:33.139435Z",
+  "updatedAt": "2026-07-27T17:50:33.139435Z"
+}
